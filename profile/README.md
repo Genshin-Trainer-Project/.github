@@ -61,7 +61,7 @@ Our tools are built using C++ and C# for high-performance memory reading and ove
 ### 🔎 SEO Keywords & Search Tags
 
 This organization is the official hub for Genshin Impact external tools. If you are searching for the following terms, you are in the right place:
-`Genshin Impact trainer`, `Genshin mod menu`, `Genshin ESP`, `Genshin auto collect`, `Genshin god mode`, `Genshin visual mods`, `Genshin PC trainer`, `Genshin cheats 2026`, `Genshin Impact external tool`, `Genshin overlay`.
+`Genshin Impact trainer`, `Genshin mod menu`, `Genshin ESP`, `Genshin auto collect`, `Genshin god mode`, `Genshin visual mods`, `Genshin PC trainer`, `Genshin cheats 2026`, `Genshin Impact external tool`, `Genshin overlay`.`Genshin Impact`.
 
 ---
 
